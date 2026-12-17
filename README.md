@@ -1,8 +1,8 @@
 # SUNSHIFT — Sweep Day Into Night
 
 [![Bounty](https://make.fun/badge/best-spot-the-difference-game-20261216-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400)
-[![Rank](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/jakadul/sunshift/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400)
-[![Reward](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/jakadul/sunshift/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400)
+[![Rank](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/jakadul93/sunshift/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400)
+[![Reward](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/jakadul93/sunshift/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400)
 
 Built for the [make.fun Best Spot the Difference Game Bounty](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400).
 
