@@ -1,0 +1,6 @@
+[
+  { "name": "01_hero_inplay.jpg", "query": "?shot=hero" },
+  { "name": "02_codex_20_kinds.jpg", "query": "?shot=codex" },
+  { "name": "03_world_atlas.jpg", "query": "?shot=atlas" },
+  { "name": "04_recap_verdict.jpg", "query": "?shot=recap" }
+]

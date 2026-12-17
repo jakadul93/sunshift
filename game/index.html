@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" /><title>SUNSHIFT — Sweep Day Into Night</title><link rel="stylesheet" href="./sunshift-atelier.css" /></head>
+<body>
+<div id="sunshift-shell" class="sh">
+<header class="top"><div class="brd"><div class="btit">SUNSHIFT</div><div id="plate-meta" class="pmet"></div></div><div class="ptrk"><div class="remh"><span id="remaining-big" class="rbig">0</span><span id="remaining-split" class="rsp"></span></div><div id="slip-pips" class="pips"></div></div><div class="marc"><canvas id="midnight-arc-canvas" width="222" height="40"></canvas></div><div class="scr"><div class="stxt"><span id="score-readout" class="pval">0</span><span id="streak-readout" class="sstr">x1</span></div><button id="mute-toggle-button" class="ibtn">SFX</button></div></header>
+<div class="rban"><span class="rbg">SUNDIAL RULE</span><span id="rule-banner-text" class="rtxt"></span></div>
+<main class="stg"><canvas id="twin-plate-canvas" width="1008" height="456"></canvas><div id="whisper-toast" class="wtst hid"></div></main>
+<footer class="dck"><div class="drow"><div class="sdp"><div class="slb"><span class="stag">DAY (Q)</span><span id="sundial-readout" class="spct"></span><span class="mtag">NIGHT (E)</span></div><input id="sundial-slider" class="sldr" type="range" min="0" max="100" value="55" aria-label="Sundial" /></div><div class="tgrp"><button id="hint-button" class="tbtn hbtn"><span class="tnm">FIREFLY</span><span id="hint-count-label" class="tsb"></span></button><button id="loupe-button" class="tbtn"><span class="tnm">LOUPE</span><span id="loupe-state-label" class="tsb"></span></button><button id="codex-button" class="tbtn"><span class="tnm">CODEX</span><span class="tsb">20 kinds</span></button><button id="atlas-button" class="tbtn"><span class="tnm">ATLAS</span><span class="tsb">144 plates</span></button></div></div><div class="scp"><span>144 PLATES</span><span class="sep">·</span><span>1,296 DIFFERENCES</span><span class="sep">·</span><span>20 KINDS (10 DAY + 10 NIGHT)</span><span class="sep">·</span><span>12 STORYBOOK WORLDS</span><span class="sep">·</span><span>6 ESCALATING MODES</span><span class="sep">·</span><span id="mode-indicator-strip" class="smod"></span></div></footer>
+<section id="codex-overlay" class="ovr hid"></section><section id="atlas-overlay" class="ovr hid"></section><section id="recap-overlay" class="ovr hid"></section><section id="title-overlay" class="ovr hid"></section>
+</div>
+<script type="module" src="./src/sunshift-boot.js"></script>
+</body>
+</html>
